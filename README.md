@@ -30,41 +30,6 @@ Customer Information: Customer Name and Communication Channel.
 Call Analysis: Reason for Contact, Response Time, and Sentiment.
 Customer Satisfaction: CSAT Score to measure customer satisfaction.
 
-## Dashboard – HOME
-
-The HOME dashboard provides an overview of call centre performance through KPI cards, charts and interactive filters.
-
-### Key Performance Indicators (KPIs)
-
-The dashboard includes the following KPIs:
-
-1. **Total Calls:** Total number of customer calls received.
-2. **Total Call Duration (Hours):** Total time spent handling calls in hours.
-3. **Total Call Duration (Minutes):** Total time spent handling calls in minutes.
-4. **Average Call Duration (Minutes):** Average time spent handling each call.
-5. **Response Time Percentage:** Percentage of calls belonging to the selected response time categories.
-
-### Visualisations
-
-| Visualisation | Purpose |
-|---|---|
-| Total Calls by Day | Shows daily call volumes. |
-| Total Calls by State | Displays the geographical distribution of calls. |
-| Total Calls by Reason | Identifies the most common reasons for customer interactions. |
-| Total Calls by Channel | Shows the distribution of calls across communication channels. |
-| Total Calls by Sentiment | Analyses customer sentiment. |
-| Total Calls by Call Centre | Compares call volumes across different call centre locations. |
-
-### Interactive Filters
-
-The dashboard includes the following slicers:
-
-- Date
-- Channel
-- City
-
-These filters allow users to explore the dashboard based on their selected criteria.
-
 ## Data Preparation and Analysis
 
 The project involves the following Power BI concepts and techniques:
